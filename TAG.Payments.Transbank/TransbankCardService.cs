@@ -2,7 +2,6 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using System.Runtime.ExceptionServices;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Web;
@@ -278,12 +277,9 @@ namespace TAG.Payments.Transbank
 							{
 								TransactionInfo = await Client.ConfirmTransaction(Transaction.Token);
 							}
-							catch (IOException ex)
+							catch (IOException) when (NrAttemptsLeft-- >= 0)
 							{
 								// Sometimes happens. Attempt again.
-
-								if (NrAttemptsLeft-- < 0)
-									ExceptionDispatchInfo.Capture(ex).Throw();
 
 								await Task.Delay(2000);
 								TryAgain = true;
