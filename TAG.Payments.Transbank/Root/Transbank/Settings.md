@@ -41,12 +41,12 @@ if exists(Posted) then
 <legend>Chilean Peso (CLP)</legend>
 <p>
 <label for="MerchantIdClp">Merchant ID:</label>  
-<input type="text" id="MerchantIdClp" name="MerchantIdClp" value='{{GetSetting("TAG.Payments.Transbank.MerchantId.CLP","")}}' autofocus required title="Merchant ID identifying the Trust Provider in the Transbank backend for CLP transactions."/>
+<input type="text" id="MerchantIdClp" name="MerchantIdClp" value="{{HtmlAttributeEncode(GetSetting("TAG.Payments.Transbank.MerchantId.CLP",""))}}" autofocus required title="Merchant ID identifying the Trust Provider in the Transbank backend for CLP transactions."/>
 </p>
 
 <p>
 <label for="MerchantSecretClp">Merchant Secret:</label>  
-<input type="password" id="MerchantSecretClp" name="MerchantSecretClp" value='{{GetSetting("TAG.Payments.Transbank.MerchantSecret.CLP","")}}' required title="Merchant Secret for CLP transactions."/>
+<input type="password" id="MerchantSecretClp" name="MerchantSecretClp" value="{{HtmlAttributeEncode(GetSetting("TAG.Payments.Transbank.MerchantSecret.CLP",""))}}" required title="Merchant Secret for CLP transactions."/>
 </p>
 </fieldset>
 
@@ -54,12 +54,12 @@ if exists(Posted) then
 <legend>Chilean Peso (USD)</legend>
 <p>
 <label for="MerchantIdUsd">Merchant ID:</label>  
-<input type="text" id="MerchantIdUsd" name="MerchantIdUsd" value='{{GetSetting("TAG.Payments.Transbank.MerchantId.USD","")}}' title="Merchant ID identifying the Trust Provider in the Transbank backend for USD transactions."/>
+<input type="text" id="MerchantIdUsd" name="MerchantIdUsd" value="{{HtmlAttributeEncode(GetSetting("TAG.Payments.Transbank.MerchantId.USD",""))}}" title="Merchant ID identifying the Trust Provider in the Transbank backend for USD transactions."/>
 </p>
 
 <p>
 <label for="MerchantSecretUsd">Merchant Secret:</label>  
-<input type="password" id="MerchantSecretUsd" name="MerchantSecretUsd" value='{{GetSetting("TAG.Payments.Transbank.MerchantSecret.USD","")}}' title="Merchant Secret for USD transactions."/>
+<input type="password" id="MerchantSecretUsd" name="MerchantSecretUsd" value="{{HtmlAttributeEncode(GetSetting("TAG.Payments.Transbank.MerchantSecret.USD",""))}}" title="Merchant Secret for USD transactions."/>
 </p>
 </fieldset>
 
